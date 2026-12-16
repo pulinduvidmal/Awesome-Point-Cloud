@@ -197,6 +197,7 @@ A **point cloud** is a collection of data points in a three-dimensional (3D) spa
 
 ## Tools and Libraries
 
+- **CADground** - Open-source 3D workspace for inspecting and measuring PLY, PCD and E57 point clouds with AI agents ([link](https://github.com/flatlogic/cadground)).
 - **Open3D** - Library for 3D data processing and visualization ([link](http://www.open3d.org/))
 - **PCL (Point Cloud Library)** - Extensive toolkit for 3D point cloud manipulation ([link](https://pointclouds.org/))
 - **PyTorch3D** - Framework for deep learning on 3D data ([link](https://github.com/facebookresearch/pytorch3d))
